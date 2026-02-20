@@ -1,0 +1,25 @@
+seed: 7
+mode: dummy
+
+beam:
+  n_events: 180
+  total_time_s: 0.01
+  mean_edep_keV: 220.0
+  sigma_edep_keV: 60.0
+
+qp:
+  tau_qp_us: 110.0
+  dt_grid_us: 2.0
+
+qubit:
+  n_qubits: 3
+  p0_err_per_us: 8.0e-5
+
+analysis:
+  n_shifts: 120
+  dt_scan_us: [5, 20, 100, 500]
+
+visualization:
+  geometry_points: 80
+  decoherence_alpha_scale: [0.8, 1.0, 1.5]
+  correlation_tau_scale: [0.7, 1.0, 1.6]

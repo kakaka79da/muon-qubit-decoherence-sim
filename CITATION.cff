@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "muon-qubit-decoherence-sim"
+message: "If you use this software, please cite it using this metadata."
+type: software
+version: 0.1.0
+authors:
+  - family-names: Kwon
+    given-names: Byeongjin
+    alias: kakaka79da
+    affiliation: Independent Research Project
+  - family-names: Kang
+    given-names: Minho
+    alias: kakaka79da
+    affiliation: Independent Research Project
+license: Apache-2.0
+repository-code: "https://github.com/kakaka79da/muon-qubit-decoherence-sim"
+abstract: >
+  Hybrid Geant4 + quasiparticle burst + Lindblad simulation framework for
+  muon-induced superconducting qubit decoherence and correlated error analysis.

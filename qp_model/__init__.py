@@ -1,0 +1,1 @@
+"""QP burst modeling package."""

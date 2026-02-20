@@ -1,0 +1,66 @@
+seed: 2026
+mode: dummy
+
+paths:
+  edep_csv: geant4_output/edep_events.csv
+  qp_csv: qp_output/Nqp_timeseries.csv
+  qubit_csv: qubit_output/T1_T2_timeseries.csv
+  error_csv: qubit_output/error_events.csv
+  dt_scan_csv: analysis_output/dt_scan_results.csv
+  burst_json: analysis_output/burst_metrics.json
+  sweep_csv: analysis_output/correlation_surface_grid.csv
+  geometry_html: outputs/geometry_3d.html
+  decoherence_html: outputs/decoherence_surface.html
+  correlation_html: outputs/correlation_surface.html
+  qp_plot: plots/qp_timeseries_examples.png
+  t1t2_plot: plots/T1_T2_drops.png
+  pvalue_plot: plots/pvalue_vs_dt.png
+  background_hist_prefix: plots/background_hist
+  results_doc: docs/results.md
+
+beam:
+  n_events: 800
+  total_time_s: 0.03
+  chip_size_mm: [10.0, 10.0, 0.5]
+  substrate_size_mm: [20.0, 20.0, 0.8]
+  package_size_mm: [30.0, 30.0, 4.0]
+  mean_edep_keV: 260.0
+  sigma_edep_keV: 90.0
+  muon_theta_sigma_deg: 12.0
+  geant4_binary: geant4_module/build/muon_edep_sim
+  auto_build_cpp: true
+  geant4_fallback_to_dummy: true
+
+qp:
+  k_qp_per_keV: 80.0
+  tau_qp_us: 140.0
+  sigma0_mm: 0.35
+  diffusion_mm2_per_us: 0.002
+  dt_grid_us: 1.0
+
+qubit:
+  n_qubits: 4
+  qubit_positions_mm:
+    - [-3.0, -3.0, 0.0]
+    - [3.0, -3.0, 0.0]
+    - [-3.0, 3.0, 0.0]
+    - [3.0, 3.0, 0.0]
+  gamma1_0_per_us: 0.008333333333
+  gamma_phi_0_per_us: 0.006666666667
+  alpha_per_qp_per_us: 1.5e-6
+  beta_per_qp_per_us: 1.2e-6
+  p0_err_per_us: 1.0e-4
+  c1_err_per_qp_per_us: 2.0e-8
+
+analysis:
+  dt_scan_us: [2, 5, 10, 20, 50, 100, 200, 500, 1000]
+  n_shifts: 400
+  min_shift_s: 0.002
+  max_shift_s: 0.05
+  burst_gap_us: 60.0
+  multi_qubit_window_us: 20.0
+
+visualization:
+  geometry_points: 350
+  decoherence_alpha_scale: [0.5, 1.0, 1.5, 2.0, 3.0]
+  correlation_tau_scale: [0.5, 1.0, 1.5, 2.0, 3.0]
