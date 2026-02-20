@@ -3,10 +3,10 @@
 ## Key Summary
 
 - Best significance at dt = 500 us
-- z-score = 4.646
-- p (Poisson tail) = 8.386e-97
-- Total errors = 11
-- Number of bursts = 10
+- z-score = 2.338
+- p (Poisson tail) = 4.041e-198
+- Total errors = 95
+- Number of bursts = 79
 
 ## Notes
 
